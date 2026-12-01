@@ -45,7 +45,7 @@
     },
     "devDependencies": {
         "@podium/eslint-config": "2.0.19",
-        "@podium/semantic-release-config": "3.0.8",
+        "@podium/semantic-release-config": "3.0.9",
         "@podium/typescript-config": "1.0.1",
         "@types/node": "24.19.2",
         "eslint": "9.39.5",
