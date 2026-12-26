@@ -1,3 +1,10 @@
+## [5.2.2](https://github.com/podium-lib/schemas/compare/v5.2.1...v5.2.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency ajv to v8.21.0 ([#295](https://github.com/podium-lib/schemas/issues/295)) ([ac589e5](https://github.com/podium-lib/schemas/commit/ac589e566b4b674ffa61358f37a851e9640649c4))
+
 ## [5.2.1](https://github.com/podium-lib/schemas/compare/v5.2.0...v5.2.1) (2026-04-24)
 
 
